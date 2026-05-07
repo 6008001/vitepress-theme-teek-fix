@@ -1,0 +1,36 @@
+// 新语法 (推荐)
+// 代码块背景样式
+@use './code-bg.scss' as *;
+// iframe 样式
+@use './iframe.scss' as *;
+//自定义变量
+@use './var.scss' as *;
+//隐藏横条
+@use './hidden.scss' as *;
+// 首页打字机渐变文字颜色
+@use './hyde-banner-desc-gradient.scss' as *;
+//代码块
+@use './vp-code.scss' as *;
+//代码组
+@use './vp-code-group.scss' as *;
+//代码块标题
+@use './vp-code-title.scss' as *;
+// 字体
+@use './font.scss' as *;
+// 文字在悬停时会出现下划线动画
+@use './hyde-homeCardSort.scss' as *;
+// container-hyde 容器
+@use './Container/container-hyde.scss' as *;
+// 图片阴影
+@use './vp-img-shadow.scss' as *;
+// 代码块阴影
+@use './vp-code-shadow.scss' as *;
+// 滚动条样式
+@use './scrollBar.scss' as *;
+// 侧边栏样式
+@use './sidebar.scss' as *;
+
+// 代码块的语言 大小写
+@import 'tk-code-style.css';
+// daisyui 主题
+@import 'daisyui-theme.css';

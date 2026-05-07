@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/prettierrc",
+  "semi": false,
+  "singleQuote": true,
+  "printWidth": 100,
+  "wrapParameters": false,
+  "plugins": [
+    "@ianvs/prettier-plugin-sort-imports",
+    "prettier-plugin-tailwindcss",
+    "prettier-plugin-sql",
+    "prettier-plugin-toml",
+    "prettier-plugin-pkg",
+    "prettier-plugin-sh",
+    "prettier-plugin-nginx",
+    "prettier-plugin-groovy",
+    "prettier-plugin-java"
+  ],
+  "overrides": [
+    {
+      "files": ["nginx.conf"],
+      "options": {
+        "parser": "nginx"
+      }
+    }
+  ]
+}

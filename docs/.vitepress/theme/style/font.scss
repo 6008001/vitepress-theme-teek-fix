@@ -1,0 +1,12 @@
+/* 定义自定义中文字体 */
+@font-face {
+  font-family: 'TsukuARdGothicStd-Bold';
+  src: url('/assets/font/TsukuARdGothicStd-Bold.woff2') format('woff2');
+  font-weight: 700; /* 与实际字体匹配 */
+  font-display: swap;
+}
+
+#app {
+  font-family:
+    'TsukuARdGothicStd-Bold', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+}

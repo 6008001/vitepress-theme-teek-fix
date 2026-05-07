@@ -1,0 +1,39 @@
+# See https://github.com/prettier/prettier/blob/main/docs/ignore.md
+# dependencies
+.editorconfig
+
+node_modules
+
+# compiled output
+dist
+dist-static
+dist-dev
+cache
+.temp
+
+# lock files
+pnpm-lock.yaml
+# user-specific files
+
+*.svg
+*.png
+*.jpg
+*.ico
+*.gif
+
+*.woff2
+*.cur
+
+*.chm
+*.dll
+*.onnx
+
+*.bat
+*.ps1
+*.ahk
+
+*.xlsx
+*.docx
+
+ppocr_keys_v1.txt
+ppocr_keys_v5.txt
